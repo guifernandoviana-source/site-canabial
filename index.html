@@ -1,0 +1,137 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Conhecendo a Cannabis</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#0d3b0d,#1f6f1f);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:40px;
+}
+
+h1{
+    font-size:3rem;
+}
+
+p{
+    max-width:900px;
+    margin:auto;
+}
+
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:40px;
+}
+
+.foto{
+    width:260px;
+    height:260px;
+    object-fit:cover;
+    border-radius:20px;
+    cursor:pointer;
+    border:4px solid #8fff8f;
+    transition:.3s;
+}
+
+.foto:hover{
+    transform:scale(1.05);
+}
+
+#info{
+    max-width:900px;
+    margin:20px auto 50px;
+    background:rgba(255,255,255,.1);
+    padding:25px;
+    border-radius:20px;
+    border:2px solid #8fff8f;
+}
+
+h2{
+    color:#8fff8f;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌿 Conhecendo a Cannabis</h1>
+<p>
+Clique em uma imagem para descobrir diferentes temas relacionados à cannabis.
+</p>
+</header>
+
+<div class="galeria">
+
+<img src="foto1.jpg" class="foto" onclick="mostrar(1)">
+<img src="foto2.jpg" class="foto" onclick="mostrar(2)">
+<img src="foto3.jpg" class="foto" onclick="mostrar(3)">
+<img src="foto4.jpg" class="foto" onclick="mostrar(4)">
+
+</div>
+
+<div id="info">
+<h2>Clique em uma imagem</h2>
+<p>Uma informação aparecerá aqui.</p>
+</div>
+
+<script>
+
+function mostrar(num){
+
+const info = document.getElementById("info");
+
+if(num==1){
+info.innerHTML = `
+<h2>🏥 Uso Medicinal</h2>
+<p>
+Em alguns países e regiões, derivados da cannabis são utilizados sob supervisão médica para determinadas condições de saúde. O uso medicinal é diferente do uso recreativo e segue regulamentações específicas.
+</p>`;
+}
+
+if(num==2){
+info.innerHTML = `
+<h2>🧠 Sistema Endocanabinoide</h2>
+<p>
+O corpo humano possui um sistema chamado endocanabinoide, estudado por pesquisadores por seu papel em funções como humor, memória, sono e percepção de dor.
+</p>`;
+}
+
+if(num==3){
+info.innerHTML = `
+<h2>📚 Debate Científico</h2>
+<p>
+A cannabis é tema de pesquisas contínuas. Cientistas investigam possíveis aplicações terapêuticas, limitações, riscos e efeitos de curto e longo prazo.
+</p>`;
+}
+
+if(num==4){
+info.innerHTML = `
+<h2>⚖️ Legislação e Sociedade</h2>
+<p>
+As leis relacionadas à cannabis variam bastante entre países. O tema envolve debates sobre saúde pública, medicina, economia e regulamentação.
+</p>`;
+}
+
+}
+
+</script>
+
+</body>
+</html>
+```
